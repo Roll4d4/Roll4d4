@@ -22,7 +22,6 @@ I'm keen on collaborating on projects related to:
 
 ## 📫 Reach Out to Me
 Feel free to connect with me for collaborations, questions, or just a chat about technology and games!
-- Email: rolling4d4@gmail.com
 
 ## 😄 Pronouns
 Attack Helicopter
